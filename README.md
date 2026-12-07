@@ -29,3 +29,8 @@ It calculates students' academic performance based on marks entered for five sub
 3. Run all cells.
 4. Enter the student details and marks.
 5. Click Calculate Result to view the results.
+
+
+## AI Usage Acknowledgement
+
+AI tools, including ChatGPT, were used to assist with code development, debugging, improving the Gradio interface, and understanding errors. The project logic and final implementation were reviewed and tested by me.
